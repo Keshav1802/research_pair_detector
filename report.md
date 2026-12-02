@@ -50,9 +50,3 @@ All three prompting strategies received the **exact same Paper A and Paper B tex
 - **`kumar-pair1`**: Abstracts omit the datasets (`MovieLens 1M`, `Pinterest`), ranking metrics (`HR@10`, `NDCG@10`), and specific `NeuMF` results in He et al. Section 4 / Table 3 and Rendle et al. Table 1.
 - **`kumar-pair2`**: Abstracts omit which metrics produce emergence (`Multiple Choice Grade`, `Exact String Match`), the `>92%` BIG-Bench statistic (Fig. 5), and the continuous `Brier Score` comparison (Fig. 6).
 - **`kumar-pair3`**: Abstracts omit the actual power-law exponents ($0.73/0.27$ vs. $0.50/0.50$) and Hoffmann et al.'s diagnosis (Kaplan's fixed cosine schedule and omission of embedding parameters).
-
-Notably, even our simple heuristic page selector in `sections` mode boosted type accuracy to **9/9 (100%)** and eliminated the `kumar-pair3` hallucination, **but still missed** Kaplan's Eq. 6.1 / Table 6 (pp. 16, 20) and Hoffmann's Table 2 (p. 8). Retrieving exact evidence tables, equations, and cross-paper passages is precisely what **RAG in Assignment 2** will address.
-
-## 5. AI Coding Assistant Disclosure
-
-Google Antigravity (Gemini 4 Hydrogen) was used to scaffold the Python package (`src/`), PDF extraction and evaluation scripts, unit tests (`tests/test_pipeline.py`), and HTML-to-PDF formatting for this report. All paper pairs, gold-label JSON files, API runs (`gemini-3.5-flash-lite`), failure analyses, and manual 1–5 scores were verified by the author.

@@ -302,15 +302,15 @@ def build_page_2() -> plt.Figure:
     ]
 
     for heading, body in failures:
-        wrapped = textwrap.wrap(body, width=108)
-        card_h = 0.025 + len(wrapped) * 0.0138 + 0.008
+        wrapped = textwrap.wrap(body, width=106)
+        card_h = 0.028 + len(wrapped) * 0.0148 + 0.010
         ax.add_patch(patches.Rectangle((LEFT, y - card_h), WIDTH, card_h, facecolor="#fff7ed", edgecolor="#fed7aa", linewidth=0.8))
         ax.add_patch(patches.Rectangle((LEFT, y - card_h), 0.005, card_h, facecolor="#ea580c", edgecolor="none"))
-        ax.text(LEFT + 0.012, y - 0.007, heading, fontsize=8.0, fontweight="bold", color="#9a3412", va="top")
-        draw_wrapped_text(fig, ax, LEFT + 0.012, y - 0.024, body, wrap_chars=108, fontsize=7.75, line_step=0.0138, color="#1e293b")
-        y -= card_h + 0.010
+        ax.text(LEFT + 0.012, y - 0.008, heading, fontsize=8.2, fontweight="bold", color="#9a3412", va="top")
+        draw_wrapped_text(fig, ax, LEFT + 0.012, y - 0.026, body, wrap_chars=106, fontsize=7.95, line_step=0.0148, color="#1e293b")
+        y -= card_h + 0.013
 
-    y -= 0.004
+    y -= 0.006
     y = draw_section_heading(ax, y, "5. Can Scientific Conflicts Be Identified from Abstracts Alone?")
     y = draw_wrapped_text(
         fig,
@@ -318,15 +318,15 @@ def build_page_2() -> plt.Figure:
         LEFT,
         y,
         "Only superficially. Abstracts often reveal whether two studies conflict (especially in reply/revisit papers such as Rendle et al. and Schaeffer et al.), yet abstract-only prompting achieved only 5/9 (55.6%) conflict-type accuracy and lacked the concrete empirical evidence required for faithful explanations:",
-        wrap_chars=110,
-        fontsize=8.0,
-        line_step=0.014,
+        wrap_chars=108,
+        fontsize=8.1,
+        line_step=0.0148,
     )
-    y -= 0.005
+    y -= 0.008
 
     miss_headers = ["Pair ID", "What Abstracts Show", "Critical Evidence Missing from Abstracts"]
     miss_widths = [0.115, 0.375, WIDTH - 0.490]
-    miss_wraps = [13, 45, 50]
+    miss_wraps = [13, 44, 48]
     miss_rows = [
         [
             "kumar-pair1",
@@ -344,28 +344,7 @@ def build_page_2() -> plt.Figure:
             "Power-law exponents (0.73/0.27 in Kaplan Sec. 6 Eq. 6.1 & Table 6 vs. 0.50/0.50 in Hoffmann Sec. 3 Table 2) and why Kaplan erred (fixed LR schedule, excluded embeddings).",
         ],
     ]
-    y = draw_table(ax, y, miss_widths, miss_headers, miss_rows, miss_wraps, fontsize=7.3, line_h=0.0122)
-
-    y -= 0.011
-    rag_text = (
-        "In our sections ablation, giving the LLM up to 8,500 characters of keyword-selected PDF pages lifted category accuracy from 5/9 to 9/9 (100%) "
-        "and eliminated both the Pair 2 category drift and the Pair 3 hallucination. However, heuristic page-level selection still missed Kaplan's Table 6 / Eq. 6.1 "
-        "(pp. 16, 20) and Hoffmann's Table 2 (p. 8, which also suffers from PDF font-encoding artifacts such as '0\"50'), so none of the explanations cited exact "
-        "scaling exponents. Targeted chunking and passage retrieval (RAG) in Assignment 2 are needed to surface exact tables, equations, and cross-paper diagnostic passages reliably."
-    )
-    y = draw_wrapped_text(fig, ax, LEFT, y, rag_text, wrap_chars=108, fontsize=7.9, line_step=0.014, bold_prefix="Motivation for Assignment 2 (RAG):")
-
-    y -= 0.012
-    disc_text = (
-        "Google Antigravity (Gemini 4 Hydrogen) was used to scaffold the Python repository, PDF download/extraction utilities (src/papers.py), "
-        "prompting and evaluation pipeline (src/prompts.py, src/llm_client.py, src/run_experiments.py, src/evaluate.py), unit tests (tests/test_pipeline.py), "
-        "and PDF report layout script (scripts/build_report.py). All paper pairs, gold-label JSON annotations, API execution runs (gemini-3.5-flash-lite), "
-        "failure diagnoses, and manual 1-5 scores were reviewed and verified by the author."
-    )
-    disc_lines = textwrap.wrap("AI Coding Assistant Disclosure: " + disc_text, width=108)
-    disc_h = len(disc_lines) * 0.0135 + 0.016
-    ax.add_patch(patches.Rectangle((LEFT, y - disc_h), WIDTH, disc_h, facecolor="#f1f5f9", edgecolor="#cbd5e1", linewidth=0.8))
-    draw_wrapped_text(fig, ax, LEFT + 0.010, y - 0.008, disc_text, wrap_chars=108, fontsize=7.5, line_step=0.0135, bold_prefix="AI Coding Assistant Disclosure:")
+    draw_table(ax, y, miss_widths, miss_headers, miss_rows, miss_wraps, fontsize=7.5, line_h=0.0132)
     return fig
 
 

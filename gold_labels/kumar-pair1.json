@@ -1,0 +1,21 @@
+{
+  "pair_id": "kumar-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://arxiv.org/pdf/1708.05031"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/pdf/2005.09683"
+  },
+  "conflicting_claim": "Neural interaction architectures (MLP and NeuMF) outperform inner-product Matrix Factorization on implicit-feedback top-K recommendation benchmarks (MovieLens 1M and Pinterest).",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4 (Figure 4 and Table 3): Reports that MLP and NeuMF consistently achieve higher HR@10 and NDCG@10 than Matrix Factorization baselines across predictive factor sizes on MovieLens 1M and Pinterest.",
+  "evidence_b": "Experimental reassessment on He et al.'s MovieLens 1M and Pinterest evaluation setup (HR@10 and NDCG@10): Shows that a properly tuned dot-product Matrix Factorization baseline matches or outperforms the reported MLP and NeuMF scores.",
+  "explanation": "He et al. conclude that replacing the dot product with a learned neural interaction function improves collaborative filtering accuracy. Rendle et al. reuse the original datasets and evaluation protocol but introduce a properly tuned dot-product Matrix Factorization baseline, showing that the claimed superiority of NeuMF fails to hold."
+}

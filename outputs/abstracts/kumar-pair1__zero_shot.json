@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair1",
+  "strategy": "zero_shot",
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:47:33.759174+00:00",
+  "input_chars": {
+    "paper_a": 1548,
+    "paper_b": 1207
+  },
+  "prediction": {
+    "conflicting_claim": "Neural network-based interaction functions outperform traditional dot-product matrix factorization for collaborative filtering.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A claims that replacing the traditional inner product with a multi-layer perceptron in neural collaborative filtering significantly improves recommendation performance over matrix factorization. In contrast, Paper B demonstrates that with proper hyperparameter tuning, simple dot-product matrix factorization substantially outperforms neural network-based learned similarities. Furthermore, Paper B questions the effectiveness and efficiency of MLPs as embedding combiners in collaborative filtering compared to Paper A's positive findings.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Neural network-based interaction functions outperform traditional dot-product matrix factorization for collaborative filtering.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A claims that replacing the traditional inner product with a multi-layer perceptron in neural collaborative filtering significantly improves recommendation performance over matrix factorization. In contrast, Paper B demonstrates that with proper hyperparameter tuning, simple dot-product matrix factorization substantially outperforms neural network-based learned similarities. Furthermore, Paper B questions the effectiveness and efficiency of MLPs as embedding combiners in collaborative filtering compared to Paper A's positive findings.\"\n}",
+  "usage": {
+    "promptTokenCount": 805,
+    "candidatesTokenCount": 133,
+    "totalTokenCount": 938,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 805
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.055
+}

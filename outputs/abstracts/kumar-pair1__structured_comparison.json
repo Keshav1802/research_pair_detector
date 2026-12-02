@@ -1,0 +1,36 @@
+{
+  "pair_id": "kumar-pair1",
+  "strategy": "structured_comparison",
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:47:35.937664+00:00",
+  "input_chars": {
+    "paper_a": 1548,
+    "paper_b": 1207
+  },
+  "prediction": {
+    "conflicting_claim": "Neural network-based interaction functions (MLPs) outperform simple dot products in collaborative filtering accuracy.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A introduced Neural Collaborative Filtering (NCF) and reported that using multi-layer perceptrons to model user-item interactions yields superior recommendation performance compared to standard matrix factorization. However, Paper B attempted to revisit these experiments and found that a properly tuned dot product actually outperforms the proposed neural architectures. Consequently, Paper B demonstrates that the original improvements were largely due to inadequate baseline tuning rather than an inherent superiority of the neural network approach.",
+    "is_valid_conflict_type": true,
+    "shared_question": "Do neural network-based architectures (such as MLPs) for user-item interaction modeling outperform traditional inner product-based matrix factorization in collaborative filtering?",
+    "paper_a_position": "Paper A claims that replacing the inner product with a neural network architecture (NCF) significantly improves collaborative filtering performance on implicit feedback datasets by learning non-linear user-item interactions.",
+    "paper_b_position": "Paper B claims that with proper hyperparameter tuning, traditional matrix factorization using a simple dot product substantially outperforms NCF, and that MLPs fail to efficiently approximate dot products.",
+    "divergence_reason": "The divergence arises because the later study re-evaluates the experimental setup with rigorous hyperparameter tuning and reveals that the reported gains of NCF were artifacts of suboptimal baselines."
+  },
+  "raw_text": "{\n  \"shared_question\": \"Do neural network-based architectures (such as MLPs) for user-item interaction modeling outperform traditional inner product-based matrix factorization in collaborative filtering?\",\n  \"paper_a_position\": \"Paper A claims that replacing the inner product with a neural network architecture (NCF) significantly improves collaborative filtering performance on implicit feedback datasets by learning non-linear user-item interactions.\",\n  \"paper_b_position\": \"Paper B claims that with proper hyperparameter tuning, traditional matrix factorization using a simple dot product substantially outperforms NCF, and that MLPs fail to efficiently approximate dot products.\",\n  \"divergence_reason\": \"The divergence arises because the later study re-evaluates the experimental setup with rigorous hyperparameter tuning and reveals that the reported gains of NCF were artifacts of suboptimal baselines.\",\n  \"conflicting_claim\": \"Neural network-based interaction functions (MLPs) outperform simple dot products in collaborative filtering accuracy.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A introduced Neural Collaborative Filtering (NCF) and reported that using multi-layer perceptrons to model user-item interactions yields superior recommendation performance compared to standard matrix factorization. However, Paper B attempted to revisit these experiments and found that a properly tuned dot product actually outperforms the proposed neural architectures. Consequently, Paper B demonstrates that the original improvements were largely due to inadequate baseline tuning rather than an inherent superiority of the neural network approach.\"\n}",
+  "usage": {
+    "promptTokenCount": 932,
+    "candidatesTokenCount": 307,
+    "totalTokenCount": 1239,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 932
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.344
+}

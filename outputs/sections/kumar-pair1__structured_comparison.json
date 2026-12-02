@@ -1,0 +1,36 @@
+{
+  "pair_id": "kumar-pair1",
+  "strategy": "structured_comparison",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:15.629946+00:00",
+  "input_chars": {
+    "paper_a": 8878,
+    "paper_b": 8538
+  },
+  "prediction": {
+    "conflicting_claim": "Multi-layer perceptron-based similarity functions outperform traditional dot-product matrix factorization for collaborative filtering.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A introduces Neural Collaborative Filtering (NCF) and shows that multi-layer perceptrons (MLPs) improve recommendation performance over traditional matrix factorization. Paper B attempts to reproduce these experiments and finds that with proper hyperparameter tuning and regularization, a simple dot product outperforms the proposed neural architectures. Thus, Paper B fails to replicate the performance advantages claimed by Paper A under equivalent evaluation tasks.",
+    "is_valid_conflict_type": true,
+    "shared_question": "Do neural network-based similarity functions (such as multi-layer perceptrons) outperform traditional dot-product models like matrix factorization for collaborative filtering?",
+    "paper_a_position": "Paper A claims that replacing the inner product with a multi-layer perceptron (NCF/NeuMF) allows the model to learn complex user-item interactions more effectively, demonstrating superior recommendation performance on benchmark datasets.",
+    "paper_b_position": "Paper B claims that with proper hyperparameter tuning, a simple dot-product matrix factorization model substantially outperforms neural collaborative filtering approaches, arguing that MLPs are harder to train and less effective.",
+    "divergence_reason": "Differences in hyperparameter tuning and experimental setup led to conflicting conclusions regarding the superiority of neural similarity functions over dot products."
+  },
+  "raw_text": "{\n  \"shared_question\": \"Do neural network-based similarity functions (such as multi-layer perceptrons) outperform traditional dot-product models like matrix factorization for collaborative filtering?\",\n  \"paper_a_position\": \"Paper A claims that replacing the inner product with a multi-layer perceptron (NCF/NeuMF) allows the model to learn complex user-item interactions more effectively, demonstrating superior recommendation performance on benchmark datasets.\",\n  \"paper_b_position\": \"Paper B claims that with proper hyperparameter tuning, a simple dot-product matrix factorization model substantially outperforms neural collaborative filtering approaches, arguing that MLPs are harder to train and less effective.\",\n  \"divergence_reason\": \"Differences in hyperparameter tuning and experimental setup led to conflicting conclusions regarding the superiority of neural similarity functions over dot products.\",\n  \"conflicting_claim\": \"Multi-layer perceptron-based similarity functions outperform traditional dot-product matrix factorization for collaborative filtering.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A introduces Neural Collaborative Filtering (NCF) and shows that multi-layer perceptrons (MLPs) improve recommendation performance over traditional matrix factorization. Paper B attempts to reproduce these experiments and finds that with proper hyperparameter tuning and regularization, a simple dot product outperforms the proposed neural architectures. Thus, Paper B fails to replicate the performance advantages claimed by Paper A under equivalent evaluation tasks.\"\n}",
+  "usage": {
+    "promptTokenCount": 4901,
+    "candidatesTokenCount": 296,
+    "totalTokenCount": 5197,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4901
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.361
+}

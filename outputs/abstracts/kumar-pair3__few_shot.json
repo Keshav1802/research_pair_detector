@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair3",
+  "strategy": "few_shot",
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:47:41.058416+00:00",
+  "input_chars": {
+    "paper_a": 802,
+    "paper_b": 1253
+  },
+  "prediction": {
+    "conflicting_claim": "Compute-optimal model training requires scaling model size disproportionately larger than dataset size.",
+    "conflict_type": "effect_size_disagreement",
+    "explanation": "Both papers agree that performance scales as a power-law with model size, dataset size, and compute budget, and that many existing models are undertrained. However, Paper A concludes that optimal training favors heavily prioritizing model size over data size, whereas Paper B finds through a more extensive model sweep that model size and training tokens should be scaled equally in tandem.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Compute-optimal model training requires scaling model size disproportionately larger than dataset size.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Both papers agree that performance scales as a power-law with model size, dataset size, and compute budget, and that many existing models are undertrained. However, Paper A concludes that optimal training favors heavily prioritizing model size over data size, whereas Paper B finds through a more extensive model sweep that model size and training tokens should be scaled equally in tandem.\"\n}",
+  "usage": {
+    "promptTokenCount": 1208,
+    "candidatesTokenCount": 120,
+    "totalTokenCount": 1328,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1208
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 0.788
+}

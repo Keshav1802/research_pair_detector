@@ -1,0 +1,36 @@
+{
+  "pair_id": "kumar-pair2",
+  "strategy": "structured_comparison",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:19.130624+00:00",
+  "input_chars": {
+    "paper_a": 8525,
+    "paper_b": 8914
+  },
+  "prediction": {
+    "conflicting_claim": "Emergent abilities in large language models are fundamental, unpredictable qualitative shifts in capability rather than artifacts of non-linear evaluation metrics applied to smoothly improving underlying representations.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A identifies qualitative, sudden jumps in capability at scale as a fundamental and unpredictable feature of large language models. In contrast, Paper B investigates the underlying mechanics and demonstrates that these apparent discontinuities are an illusion created by nonlinear evaluation metrics like exact string match. When evaluated with continuous or linear metrics, the underlying performance improves smoothly and predictably with scale, showing that the choice of metric drives the perceived emergence.",
+    "is_valid_conflict_type": true,
+    "shared_question": "Do large language models exhibit true emergent abilities—sharp and unpredictable performance jumps at certain scale thresholds—or are these phenomena artifacts of measurement choices?",
+    "paper_a_position": "Paper A claims that large language models exhibit genuine emergent abilities that are absent in smaller models and unpredictable by simple extrapolation, supporting this with empirical examples across various NLP and reasoning tasks.",
+    "paper_b_position": "Paper B claims that emergent abilities are largely a mirage caused by the use of nonlinear or discontinuous evaluation metrics (such as exact-match accuracy), demonstrating that continuous metrics reveal smooth and predictable scaling improvements.",
+    "divergence_reason": "The disagreement arises from a methodological and conceptual difference in how model performance across scale is evaluated and defined, specifically the choice between nonlinear/discontinuous metrics versus linear/continuous metrics."
+  },
+  "raw_text": "{\n  \"shared_question\": \"Do large language models exhibit true emergent abilities—sharp and unpredictable performance jumps at certain scale thresholds—or are these phenomena artifacts of measurement choices?\",\n  \"paper_a_position\": \"Paper A claims that large language models exhibit genuine emergent abilities that are absent in smaller models and unpredictable by simple extrapolation, supporting this with empirical examples across various NLP and reasoning tasks.\",\n  \"paper_b_position\": \"Paper B claims that emergent abilities are largely a mirage caused by the use of nonlinear or discontinuous evaluation metrics (such as exact-match accuracy), demonstrating that continuous metrics reveal smooth and predictable scaling improvements.\",\n  \"divergence_reason\": \"The disagreement arises from a methodological and conceptual difference in how model performance across scale is evaluated and defined, specifically the choice between nonlinear/discontinuous metrics versus linear/continuous metrics.\",\n  \"conflicting_claim\": \"Emergent abilities in large language models are fundamental, unpredictable qualitative shifts in capability rather than artifacts of non-linear evaluation metrics applied to smoothly improving underlying representations.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A identifies qualitative, sudden jumps in capability at scale as a fundamental and unpredictable feature of large language models. In contrast, Paper B investigates the underlying mechanics and demonstrates that these apparent discontinuities are an illusion created by nonlinear evaluation metrics like exact string match. When evaluated with continuous or linear metrics, the underlying performance improves smoothly and predictably with scale, showing that the choice of metric drives the perceived emergence.\"\n}",
+  "usage": {
+    "promptTokenCount": 4891,
+    "candidatesTokenCount": 317,
+    "totalTokenCount": 5208,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4891
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.519
+}

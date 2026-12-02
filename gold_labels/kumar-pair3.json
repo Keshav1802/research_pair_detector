@@ -1,0 +1,21 @@
+{
+  "pair_id": "kumar-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/pdf/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, Laurent Sifre",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/pdf/2203.15556"
+  },
+  "conflicting_claim": "Under a fixed compute budget, optimal Transformer language model scaling requires increasing model parameter count much faster than training dataset size.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Section 6 (Equation 6.1, Figure 3, and Table 6): Estimates compute-optimal scaling exponents of N ~ C^0.73 for non-embedding parameters and D ~ C^0.27 for training tokens, concluding that very large models trained short of convergence are most compute-efficient.",
+  "evidence_b": "Section 3 (Table 2, Approaches 1-3): Estimates equal compute-optimal scaling exponents of a = 0.50 for parameters and b = 0.50 for training tokens, finding that every doubling of model size should be matched by a doubling of training tokens (demonstrated by 70B Chinchilla outperforming 280B Gopher).",
+  "explanation": "Both studies find power-law relationships governing compute-optimal allocation between model size and training tokens, but they estimate substantially different scaling magnitudes. Hoffmann et al. show that Kaplan et al. underestimated data requirements by using a fixed learning-rate schedule across training horizons and excluding embedding parameters, leaving prior large models significantly undertrained."
+}

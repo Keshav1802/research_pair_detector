@@ -1,0 +1,313 @@
+{
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "strategies": [
+    "zero_shot",
+    "few_shot",
+    "structured_comparison"
+  ],
+  "generated_at_utc": "2026-12-02T18:47:42.570229+00:00",
+  "runs": [
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "zero_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:33.759174+00:00",
+      "input_chars": {
+        "paper_a": 1548,
+        "paper_b": 1207
+      },
+      "prediction": {
+        "conflicting_claim": "Neural network-based interaction functions outperform traditional dot-product matrix factorization for collaborative filtering.",
+        "conflict_type": "contradictory_results",
+        "explanation": "Paper A claims that replacing the traditional inner product with a multi-layer perceptron in neural collaborative filtering significantly improves recommendation performance over matrix factorization. In contrast, Paper B demonstrates that with proper hyperparameter tuning, simple dot-product matrix factorization substantially outperforms neural network-based learned similarities. Furthermore, Paper B questions the effectiveness and efficiency of MLPs as embedding combiners in collaborative filtering compared to Paper A's positive findings.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Neural network-based interaction functions outperform traditional dot-product matrix factorization for collaborative filtering.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A claims that replacing the traditional inner product with a multi-layer perceptron in neural collaborative filtering significantly improves recommendation performance over matrix factorization. In contrast, Paper B demonstrates that with proper hyperparameter tuning, simple dot-product matrix factorization substantially outperforms neural network-based learned similarities. Furthermore, Paper B questions the effectiveness and efficiency of MLPs as embedding combiners in collaborative filtering compared to Paper A's positive findings.\"\n}",
+      "usage": {
+        "promptTokenCount": 805,
+        "candidatesTokenCount": 133,
+        "totalTokenCount": 938,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 805
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 1.055
+    },
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "few_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:34.593009+00:00",
+      "input_chars": {
+        "paper_a": 1548,
+        "paper_b": 1207
+      },
+      "prediction": {
+        "conflicting_claim": "Replacing the standard inner product with a multi-layer perceptron in neural collaborative filtering yields superior recommendation performance.",
+        "conflict_type": "methodological_disagreement",
+        "explanation": "Paper A asserts that using a multi-layer perceptron to learn user-item interactions provides significant performance gains over traditional matrix factorization. Paper B disputes this conclusion by showing that proper hyperparameter tuning of the simple dot product outperforms the proposed MLP approach, attributing Paper A's gains to suboptimal baselines rather than architectural superiority.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Replacing the standard inner product with a multi-layer perceptron in neural collaborative filtering yields superior recommendation performance.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A asserts that using a multi-layer perceptron to learn user-item interactions provides significant performance gains over traditional matrix factorization. Paper B disputes this conclusion by showing that proper hyperparameter tuning of the simple dot product outperforms the proposed MLP approach, attributing Paper A's gains to suboptimal baselines rather than architectural superiority.\"\n}",
+      "usage": {
+        "promptTokenCount": 1276,
+        "candidatesTokenCount": 117,
+        "totalTokenCount": 1393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1276
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 0.833
+    },
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "structured_comparison",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:35.937664+00:00",
+      "input_chars": {
+        "paper_a": 1548,
+        "paper_b": 1207
+      },
+      "prediction": {
+        "conflicting_claim": "Neural network-based interaction functions (MLPs) outperform simple dot products in collaborative filtering accuracy.",
+        "conflict_type": "replication_failure",
+        "explanation": "Paper A introduced Neural Collaborative Filtering (NCF) and reported that using multi-layer perceptrons to model user-item interactions yields superior recommendation performance compared to standard matrix factorization. However, Paper B attempted to revisit these experiments and found that a properly tuned dot product actually outperforms the proposed neural architectures. Consequently, Paper B demonstrates that the original improvements were largely due to inadequate baseline tuning rather than an inherent superiority of the neural network approach.",
+        "is_valid_conflict_type": true,
+        "shared_question": "Do neural network-based architectures (such as MLPs) for user-item interaction modeling outperform traditional inner product-based matrix factorization in collaborative filtering?",
+        "paper_a_position": "Paper A claims that replacing the inner product with a neural network architecture (NCF) significantly improves collaborative filtering performance on implicit feedback datasets by learning non-linear user-item interactions.",
+        "paper_b_position": "Paper B claims that with proper hyperparameter tuning, traditional matrix factorization using a simple dot product substantially outperforms NCF, and that MLPs fail to efficiently approximate dot products.",
+        "divergence_reason": "The divergence arises because the later study re-evaluates the experimental setup with rigorous hyperparameter tuning and reveals that the reported gains of NCF were artifacts of suboptimal baselines."
+      },
+      "raw_text": "{\n  \"shared_question\": \"Do neural network-based architectures (such as MLPs) for user-item interaction modeling outperform traditional inner product-based matrix factorization in collaborative filtering?\",\n  \"paper_a_position\": \"Paper A claims that replacing the inner product with a neural network architecture (NCF) significantly improves collaborative filtering performance on implicit feedback datasets by learning non-linear user-item interactions.\",\n  \"paper_b_position\": \"Paper B claims that with proper hyperparameter tuning, traditional matrix factorization using a simple dot product substantially outperforms NCF, and that MLPs fail to efficiently approximate dot products.\",\n  \"divergence_reason\": \"The divergence arises because the later study re-evaluates the experimental setup with rigorous hyperparameter tuning and reveals that the reported gains of NCF were artifacts of suboptimal baselines.\",\n  \"conflicting_claim\": \"Neural network-based interaction functions (MLPs) outperform simple dot products in collaborative filtering accuracy.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A introduced Neural Collaborative Filtering (NCF) and reported that using multi-layer perceptrons to model user-item interactions yields superior recommendation performance compared to standard matrix factorization. However, Paper B attempted to revisit these experiments and found that a properly tuned dot product actually outperforms the proposed neural architectures. Consequently, Paper B demonstrates that the original improvements were largely due to inadequate baseline tuning rather than an inherent superiority of the neural network approach.\"\n}",
+      "usage": {
+        "promptTokenCount": 932,
+        "candidatesTokenCount": 307,
+        "totalTokenCount": 1239,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 932
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 1.344
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "zero_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:36.825794+00:00",
+      "input_chars": {
+        "paper_a": 630,
+        "paper_b": 1584
+      },
+      "prediction": {
+        "conflicting_claim": "Paper A claims that large language models exhibit unpredictable emergent abilities that suddenly appear at larger scales, whereas Paper B claims these emergent abilities are a mirage caused by the choice of nonlinear or discontinuous evaluation metrics rather than a fundamental property of scaling.",
+        "conflict_type": "methodological_disagreement",
+        "explanation": "Paper A posits that emergence is a genuine, unpredictable qualitative shift occurring only in sufficiently large models, which cannot be anticipated by extrapolating small-model performance. In contrast, Paper B investigates the underlying methodology of measuring performance and demonstrates that such sharp transitions are artifacts of metric selection. By switching to continuous or linear metrics, Paper B shows that model performance improves smoothly and predictably with scale, thus refuting the notion of true emergence.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Paper A claims that large language models exhibit unpredictable emergent abilities that suddenly appear at larger scales, whereas Paper B claims these emergent abilities are a mirage caused by the choice of nonlinear or discontinuous evaluation metrics rather than a fundamental property of scaling.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A posits that emergence is a genuine, unpredictable qualitative shift occurring only in sufficiently large models, which cannot be anticipated by extrapolating small-model performance. In contrast, Paper B investigates the underlying methodology of measuring performance and demonstrates that such sharp transitions are artifacts of metric selection. By switching to continuous or linear metrics, Paper B shows that model performance improves smoothly and predictably with scale, thus refuting the notion of true emergence.\"\n}",
+      "usage": {
+        "promptTokenCount": 701,
+        "candidatesTokenCount": 164,
+        "totalTokenCount": 865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 701
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 0.887
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "few_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:38.102177+00:00",
+      "input_chars": {
+        "paper_a": 630,
+        "paper_b": 1584
+      },
+      "prediction": {
+        "conflicting_claim": "Large language models display true emergent abilities that transition instantaneously and unpredictably at larger scales.",
+        "conflict_type": "methodological_disagreement",
+        "explanation": "Paper A claims that emergent abilities are fundamental, unpredictable properties of scaling large language models that do not appear in smaller models. Paper B disputes this interpretation, demonstrating through metric analysis and experiments that the apparent emergence is an artifact of nonlinear or discontinuous evaluation metrics rather than sudden changes in model behavior.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Large language models display true emergent abilities that transition instantaneously and unpredictably at larger scales.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A claims that emergent abilities are fundamental, unpredictable properties of scaling large language models that do not appear in smaller models. Paper B disputes this interpretation, demonstrating through metric analysis and experiments that the apparent emergence is an artifact of nonlinear or discontinuous evaluation metrics rather than sudden changes in model behavior.\"\n}",
+      "usage": {
+        "promptTokenCount": 1172,
+        "candidatesTokenCount": 106,
+        "totalTokenCount": 1278,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1172
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 1.275
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "structured_comparison",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:39.378970+00:00",
+      "input_chars": {
+        "paper_a": 630,
+        "paper_b": 1584
+      },
+      "prediction": {
+        "conflicting_claim": "Large language models exhibit sudden, unpredictable emergent abilities that cannot be anticipated from smaller-scale performance.",
+        "conflict_type": "definition_scope_mismatch",
+        "explanation": "Paper A identifies emergence as a qualitative behavioral shift exclusive to large-scale models based on standard performance metrics. Paper B reframes this phenomenon, showing that the apparent sharpness and unpredictability of emergence are artifacts of nonlinear metric definitions rather than fundamental changes in model capabilities. Consequently, the disagreement stems from differing definitions and measurement frameworks regarding what constitutes an emergent capability.",
+        "is_valid_conflict_type": true,
+        "shared_question": "Do large language models exhibit true emergent abilities that appear unpredictably and abruptly at larger scales, or are these apparent phenomena artifacts of metric choice?",
+        "paper_a_position": "Paper A claims that large language models display genuine emergent abilities—capabilities absent in smaller models but present in larger ones—which cannot be predicted by simply extrapolating performance trends.",
+        "paper_b_position": "Paper B argues that emergent abilities are largely a mirage caused by the researcher's choice of nonlinear or discontinuous evaluation metrics, and that continuous metrics reveal smooth, predictable performance scaling.",
+        "divergence_reason": "The divergence arises because Paper A evaluates model outputs using standard task metrics that can be nonlinear, whereas Paper B demonstrates that changing to linear or continuous metrics makes the supposed emergence disappear."
+      },
+      "raw_text": "{\n  \"shared_question\": \"Do large language models exhibit true emergent abilities that appear unpredictably and abruptly at larger scales, or are these apparent phenomena artifacts of metric choice?\",\n  \"paper_a_position\": \"Paper A claims that large language models display genuine emergent abilities—capabilities absent in smaller models but present in larger ones—which cannot be predicted by simply extrapolating performance trends.\",\n  \"paper_b_position\": \"Paper B argues that emergent abilities are largely a mirage caused by the researcher's choice of nonlinear or discontinuous evaluation metrics, and that continuous metrics reveal smooth, predictable performance scaling.\",\n  \"divergence_reason\": \"The divergence arises because Paper A evaluates model outputs using standard task metrics that can be nonlinear, whereas Paper B demonstrates that changing to linear or continuous metrics makes the supposed emergence disappear.\",\n  \"conflicting_claim\": \"Large language models exhibit sudden, unpredictable emergent abilities that cannot be anticipated from smaller-scale performance.\",\n  \"conflict_type\": \"definition_scope_mismatch\",\n  \"explanation\": \"Paper A identifies emergence as a qualitative behavioral shift exclusive to large-scale models based on standard performance metrics. Paper B reframes this phenomenon, showing that the apparent sharpness and unpredictability of emergence are artifacts of nonlinear metric definitions rather than fundamental changes in model capabilities. Consequently, the disagreement stems from differing definitions and measurement frameworks regarding what constitutes an emergent capability.\"\n}",
+      "usage": {
+        "promptTokenCount": 828,
+        "candidatesTokenCount": 292,
+        "totalTokenCount": 1120,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 828
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 1.276
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "zero_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:40.269226+00:00",
+      "input_chars": {
+        "paper_a": 802,
+        "paper_b": 1253
+      },
+      "prediction": {
+        "conflicting_claim": "Paper A claims that optimal compute allocation requires training very large models on relatively modest amounts of data, whereas Paper B claims that model size and training tokens should be scaled equally under a given compute budget.",
+        "conflict_type": "contradictory_results",
+        "explanation": "Paper A concludes that larger models are significantly more sample-efficient and that optimal training involves stopping well before convergence with modest data sizes. In contrast, Paper B demonstrates through extensive experimentation that current models are undertrained and that the number of training tokens should be increased at the same rate as model size for optimal performance. Consequently, Paper B's findings challenge the specific scaling allocations and sample-efficiency conclusions proposed in Paper A.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Paper A claims that optimal compute allocation requires training very large models on relatively modest amounts of data, whereas Paper B claims that model size and training tokens should be scaled equally under a given compute budget.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A concludes that larger models are significantly more sample-efficient and that optimal training involves stopping well before convergence with modest data sizes. In contrast, Paper B demonstrates through extensive experimentation that current models are undertrained and that the number of training tokens should be increased at the same rate as model size for optimal performance. Consequently, Paper B's findings challenge the specific scaling allocations and sample-efficiency conclusions proposed in Paper A.\"\n}",
+      "usage": {
+        "promptTokenCount": 737,
+        "candidatesTokenCount": 155,
+        "totalTokenCount": 892,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 737
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 0.889
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "few_shot",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:41.058416+00:00",
+      "input_chars": {
+        "paper_a": 802,
+        "paper_b": 1253
+      },
+      "prediction": {
+        "conflicting_claim": "Compute-optimal model training requires scaling model size disproportionately larger than dataset size.",
+        "conflict_type": "effect_size_disagreement",
+        "explanation": "Both papers agree that performance scales as a power-law with model size, dataset size, and compute budget, and that many existing models are undertrained. However, Paper A concludes that optimal training favors heavily prioritizing model size over data size, whereas Paper B finds through a more extensive model sweep that model size and training tokens should be scaled equally in tandem.",
+        "is_valid_conflict_type": true
+      },
+      "raw_text": "{\n  \"conflicting_claim\": \"Compute-optimal model training requires scaling model size disproportionately larger than dataset size.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Both papers agree that performance scales as a power-law with model size, dataset size, and compute budget, and that many existing models are undertrained. However, Paper A concludes that optimal training favors heavily prioritizing model size over data size, whereas Paper B finds through a more extensive model sweep that model size and training tokens should be scaled equally in tandem.\"\n}",
+      "usage": {
+        "promptTokenCount": 1208,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 1328,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1208
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 0.788
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "structured_comparison",
+      "text_scope": "abstracts",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "timestamp_utc": "2026-12-02T18:47:42.569471+00:00",
+      "input_chars": {
+        "paper_a": 802,
+        "paper_b": 1253
+      },
+      "prediction": {
+        "conflicting_claim": "The optimal allocation of a fixed compute budget requires scaling model size disproportionately larger than dataset size versus scaling model size and dataset size equally.",
+        "conflict_type": "effect_size_disagreement",
+        "explanation": "Both studies agree that performance scales as a power-law with compute, model size, and dataset size, and both seek to optimize the trade-off between parameters and tokens under a fixed compute budget. However, Paper A estimates that model size should absorb the vast majority of compute scaling, whereas Paper B finds through a more extensive grid of models and token counts that parameters and tokens should be scaled in equal proportion. Consequently, they estimate notably different effect magnitudes for the optimal allocation ratio, leading to the practical realization of significantly different models like Chinchilla in Paper B.",
+        "is_valid_conflict_type": true,
+        "shared_question": "How should a fixed training compute budget be optimally allocated between model size (number of parameters) and dataset size (number of tokens) for transformer language models?",
+        "paper_a_position": "Paper A claims that compute-optimal training requires scaling model size much faster than dataset size, meaning larger models should be trained on relatively modest data and stopped before convergence.",
+        "paper_b_position": "Paper B claims that current large language models are undertrained and that model size and the number of training tokens should be scaled equally in tandem for compute-optimal training.",
+        "divergence_reason": "Differences in the methodology used to estimate parameter and token scaling exponents, specifically regarding dataset token ranges and parametric fitting approaches, led to different conclusions about the optimal allocation ratio."
+      },
+      "raw_text": "{\n  \"shared_question\": \"How should a fixed training compute budget be optimally allocated between model size (number of parameters) and dataset size (number of tokens) for transformer language models?\",\n  \"paper_a_position\": \"Paper A claims that compute-optimal training requires scaling model size much faster than dataset size, meaning larger models should be trained on relatively modest data and stopped before convergence.\",\n  \"paper_b_position\": \"Paper B claims that current large language models are undertrained and that model size and the number of training tokens should be scaled equally in tandem for compute-optimal training.\",\n  \"divergence_reason\": \"Differences in the methodology used to estimate parameter and token scaling exponents, specifically regarding dataset token ranges and parametric fitting approaches, led to different conclusions about the optimal allocation ratio.\",\n  \"conflicting_claim\": \"The optimal allocation of a fixed compute budget requires scaling model size disproportionately larger than dataset size versus scaling model size and dataset size equally.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Both studies agree that performance scales as a power-law with compute, model size, and dataset size, and both seek to optimize the trade-off between parameters and tokens under a fixed compute budget. However, Paper A estimates that model size should absorb the vast majority of compute scaling, whereas Paper B finds through a more extensive grid of models and token counts that parameters and tokens should be scaled in equal proportion. Consequently, they estimate notably different effect magnitudes for the optimal allocation ratio, leading to the practical realization of significantly different models like Chinchilla in Paper B.\",\n  \"same_research_question\": true\n}",
+      "usage": {
+        "promptTokenCount": 864,
+        "candidatesTokenCount": 350,
+        "totalTokenCount": 1214,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 864
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "latency_sec": 1.51
+    }
+  ]
+}

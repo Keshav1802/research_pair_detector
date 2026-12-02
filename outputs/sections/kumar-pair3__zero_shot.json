@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair3",
+  "strategy": "zero_shot",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:20.116894+00:00",
+  "input_chars": {
+    "paper_a": 8525,
+    "paper_b": 8585
+  },
+  "prediction": {
+    "conflicting_claim": "Paper A claims that compute-optimal training requires scaling model size at a much faster rate than dataset size, whereas Paper B claims that model size and the number of training tokens should be scaled equally.",
+    "conflict_type": "effect_size_disagreement",
+    "explanation": "Both papers investigate how to allocate a fixed compute budget between model size and training tokens, finding that larger models are generally more efficient. However, they disagree on the precise scaling exponents for optimal allocation; Paper A recommends prioritizing larger parameter counts over more tokens, while Paper B (Chinchilla) demonstrates that models and tokens should be scaled in equal proportion, meaning prior models were significantly undertrained on data.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Paper A claims that compute-optimal training requires scaling model size at a much faster rate than dataset size, whereas Paper B claims that model size and the number of training tokens should be scaled equally.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Both papers investigate how to allocate a fixed compute budget between model size and training tokens, finding that larger models are generally more efficient. However, they disagree on the precise scaling exponents for optimal allocation; Paper A recommends prioritizing larger parameter counts over more tokens, while Paper B (Chinchilla) demonstrates that models and tokens should be scaled in equal proportion, meaning prior models were significantly undertrained on data.\"\n}",
+  "usage": {
+    "promptTokenCount": 4798,
+    "candidatesTokenCount": 152,
+    "totalTokenCount": 4950,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4798
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 0.985
+}

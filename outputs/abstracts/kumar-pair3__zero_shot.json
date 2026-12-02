@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair3",
+  "strategy": "zero_shot",
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:47:40.269226+00:00",
+  "input_chars": {
+    "paper_a": 802,
+    "paper_b": 1253
+  },
+  "prediction": {
+    "conflicting_claim": "Paper A claims that optimal compute allocation requires training very large models on relatively modest amounts of data, whereas Paper B claims that model size and training tokens should be scaled equally under a given compute budget.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A concludes that larger models are significantly more sample-efficient and that optimal training involves stopping well before convergence with modest data sizes. In contrast, Paper B demonstrates through extensive experimentation that current models are undertrained and that the number of training tokens should be increased at the same rate as model size for optimal performance. Consequently, Paper B's findings challenge the specific scaling allocations and sample-efficiency conclusions proposed in Paper A.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Paper A claims that optimal compute allocation requires training very large models on relatively modest amounts of data, whereas Paper B claims that model size and training tokens should be scaled equally under a given compute budget.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A concludes that larger models are significantly more sample-efficient and that optimal training involves stopping well before convergence with modest data sizes. In contrast, Paper B demonstrates through extensive experimentation that current models are undertrained and that the number of training tokens should be increased at the same rate as model size for optimal performance. Consequently, Paper B's findings challenge the specific scaling allocations and sample-efficiency conclusions proposed in Paper A.\"\n}",
+  "usage": {
+    "promptTokenCount": 737,
+    "candidatesTokenCount": 155,
+    "totalTokenCount": 892,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 737
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 0.889
+}

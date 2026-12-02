@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/papers/*.pdf
+data/extracted/*.json
+!data/papers/.gitkeep
+!data/extracted/.gitkeep

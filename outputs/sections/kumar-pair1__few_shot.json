@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair1",
+  "strategy": "few_shot",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:14.268323+00:00",
+  "input_chars": {
+    "paper_a": 8878,
+    "paper_b": 8538
+  },
+  "prediction": {
+    "conflicting_claim": "Replacing the standard inner product in matrix factorization with a neural network architecture (like an MLP) significantly improves collaborative filtering recommendation performance.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A introduces Neural Collaborative Filtering (NCF) and demonstrates that using a multi-layer perceptron to learn user-item interactions outperforms traditional matrix factorization. Paper B revisits these experiments and shows that with proper hyperparameter tuning and regularization, a simple dot product substantially outperforms the proposed neural network-based similarity functions, failing to reproduce the claimed superiority of NCF.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Replacing the standard inner product in matrix factorization with a neural network architecture (like an MLP) significantly improves collaborative filtering recommendation performance.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A introduces Neural Collaborative Filtering (NCF) and demonstrates that using a multi-layer perceptron to learn user-item interactions outperforms traditional matrix factorization. Paper B revisits these experiments and shows that with proper hyperparameter tuning and regularization, a simple dot product substantially outperforms the proposed neural network-based similarity functions, failing to reproduce the claimed superiority of NCF.\"\n}",
+  "usage": {
+    "promptTokenCount": 5245,
+    "candidatesTokenCount": 128,
+    "totalTokenCount": 5373,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5245
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 0.877
+}

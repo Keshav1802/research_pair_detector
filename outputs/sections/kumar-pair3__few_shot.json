@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair3",
+  "strategy": "few_shot",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:21.369192+00:00",
+  "input_chars": {
+    "paper_a": 8525,
+    "paper_b": 8585
+  },
+  "prediction": {
+    "conflicting_claim": "Model size and training data size should scale unequally under a fixed compute budget, prioritizing larger models over more data.",
+    "conflict_type": "effect_size_disagreement",
+    "explanation": "Both Paper A and Paper B use power-law scaling to study optimal compute allocation for language models and agree that larger models are more sample-efficient. However, they estimate very different scaling exponents for how model parameters and training tokens should balance, with Paper B demonstrating that Paper A significantly underestimated the optimal amount of training data needed for a given model size.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Model size and training data size should scale unequally under a fixed compute budget, prioritizing larger models over more data.\",\n  \"conflict_type\": \"effect_size_disagreement\",\n  \"explanation\": \"Both Paper A and Paper B use power-law scaling to study optimal compute allocation for language models and agree that larger models are more sample-efficient. However, they estimate very different scaling exponents for how model parameters and training tokens should balance, with Paper B demonstrating that Paper A significantly underestimated the optimal amount of training data needed for a given model size.\"\n}",
+  "usage": {
+    "promptTokenCount": 5269,
+    "candidatesTokenCount": 126,
+    "totalTokenCount": 5395,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5269
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.251
+}

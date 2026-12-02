@@ -1,0 +1,9 @@
+[project]
+name = "research-pair-detector"
+version = "0.1.0"
+description = "Scientific conflict detection across paper pairs using LLM prompting."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair2",
+  "strategy": "few_shot",
+  "text_scope": "abstracts",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:47:38.102177+00:00",
+  "input_chars": {
+    "paper_a": 630,
+    "paper_b": 1584
+  },
+  "prediction": {
+    "conflicting_claim": "Large language models display true emergent abilities that transition instantaneously and unpredictably at larger scales.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A claims that emergent abilities are fundamental, unpredictable properties of scaling large language models that do not appear in smaller models. Paper B disputes this interpretation, demonstrating through metric analysis and experiments that the apparent emergence is an artifact of nonlinear or discontinuous evaluation metrics rather than sudden changes in model behavior.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Large language models display true emergent abilities that transition instantaneously and unpredictably at larger scales.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A claims that emergent abilities are fundamental, unpredictable properties of scaling large language models that do not appear in smaller models. Paper B disputes this interpretation, demonstrating through metric analysis and experiments that the apparent emergence is an artifact of nonlinear or discontinuous evaluation metrics rather than sudden changes in model behavior.\"\n}",
+  "usage": {
+    "promptTokenCount": 1172,
+    "candidatesTokenCount": 106,
+    "totalTokenCount": 1278,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1172
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.275
+}

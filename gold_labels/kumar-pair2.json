@@ -1,0 +1,21 @@
+{
+  "pair_id": "kumar-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/pdf/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/pdf/2304.15004"
+  },
+  "conflicting_claim": "Large language models exhibit sharp, unpredictable emergent abilities that appear abruptly once model scale crosses a critical threshold.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3 (Figure 2A-D and Figure 3): Documents near-random performance at smaller scales followed by abrupt jumps in accuracy on few-shot BIG-Bench and prompted reasoning tasks as model size and training FLOPs increase.",
+  "evidence_b": "Figures 5 and 6: Shows that over 92% of claimed emergent abilities on BIG-Bench occur under two nonlinear or discontinuous metrics (Multiple Choice Grade and Exact String Match), and that switching LaMDA evaluation from Multiple Choice Grade to the continuous Brier Score turns the abrupt jump into smooth, predictable improvement.",
+  "explanation": "Wei et al. interpret sudden accuracy spikes on benchmarks like BIG-Bench as fundamental qualitative shifts in LLM capabilities at scale. Schaeffer et al. demonstrate that this apparent discontinuity is driven by the researcher's choice of nonlinear or thresholded evaluation metrics rather than abrupt underlying changes in model behavior."
+}

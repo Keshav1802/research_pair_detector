@@ -1,0 +1,101 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "text_scope": "abstracts",
+  "rubric": {
+    "conflict_type_match": "Exact category match against gold_labels/*.json",
+    "claim_match": "Yes = accurately identifies core disputed claim; Partial = captures disagreement but phrased as two-sided meta-summary",
+    "explanation_score": "1 (wrong) to 5 (as good as reference gold explanation)"
+  },
+  "scores": [
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "zero_shot",
+      "gold_type": "replication_failure",
+      "pred_type": "contradictory_results",
+      "type_match": false,
+      "claim_match": "Yes",
+      "explanation_score": 3,
+      "notes": "Captures opposing outcomes accurately, but misses that Paper B specifically revisited Paper A's original setup."
+    },
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "few_shot",
+      "gold_type": "replication_failure",
+      "pred_type": "methodological_disagreement",
+      "type_match": false,
+      "claim_match": "Yes",
+      "explanation_score": 3,
+      "notes": "Biased toward methodological_disagreement by few-shot Example 2; misses failed replication framing."
+    },
+    {
+      "pair_id": "kumar-pair1",
+      "strategy": "structured_comparison",
+      "gold_type": "replication_failure",
+      "pred_type": "replication_failure",
+      "type_match": true,
+      "claim_match": "Yes",
+      "explanation_score": 4,
+      "notes": "Correctly recognizes failed replication on revisited experiments; lacks dataset/metric specifics from body."
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "zero_shot",
+      "gold_type": "methodological_disagreement",
+      "pred_type": "methodological_disagreement",
+      "type_match": true,
+      "claim_match": "Partial",
+      "explanation_score": 4,
+      "notes": "Good metric-artifact explanation; conflicting_claim written as a two-sided Paper A vs Paper B summary."
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "few_shot",
+      "gold_type": "methodological_disagreement",
+      "pred_type": "methodological_disagreement",
+      "type_match": true,
+      "claim_match": "Yes",
+      "explanation_score": 4,
+      "notes": "Crisp 2-sentence explanation and clean single-sentence claim; lacks BIG-Bench metric statistics from body."
+    },
+    {
+      "pair_id": "kumar-pair2",
+      "strategy": "structured_comparison",
+      "gold_type": "methodological_disagreement",
+      "pred_type": "definition_scope_mismatch",
+      "type_match": false,
+      "claim_match": "Yes",
+      "explanation_score": 3,
+      "notes": "Drifts from evaluation metrics into 'differing definitions and measurement frameworks', causing wrong label."
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "zero_shot",
+      "gold_type": "effect_size_disagreement",
+      "pred_type": "contradictory_results",
+      "type_match": false,
+      "claim_match": "Partial",
+      "explanation_score": 3,
+      "notes": "Treats differing scaling allocations as flat contradiction without recognizing shared power-law framing."
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "few_shot",
+      "gold_type": "effect_size_disagreement",
+      "pred_type": "effect_size_disagreement",
+      "type_match": true,
+      "claim_match": "Yes",
+      "explanation_score": 3,
+      "notes": "Correct category, but falsely claims 'Both papers agree that ... many existing models are undertrained'."
+    },
+    {
+      "pair_id": "kumar-pair3",
+      "strategy": "structured_comparison",
+      "gold_type": "effect_size_disagreement",
+      "pred_type": "effect_size_disagreement",
+      "type_match": true,
+      "claim_match": "Partial",
+      "explanation_score": 4,
+      "notes": "Accurately distinguishes differing effect magnitudes without hallucination; lacks exponents (0.73/0.27 vs 0.50/0.50)."
+    }
+  ]
+}

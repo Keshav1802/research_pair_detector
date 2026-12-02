@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair2",
+  "strategy": "few_shot",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:17.610325+00:00",
+  "input_chars": {
+    "paper_a": 8525,
+    "paper_b": 8914
+  },
+  "prediction": {
+    "conflicting_claim": "Large language models display genuine emergent abilities that appear suddenly and unpredictably at larger scales.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A asserts that emergent abilities are true, unpredictable qualitative leaps happening at specific model scales. Paper B challenges this by demonstrating that these sharp transitions are artifacts of nonlinear or discontinuous evaluation metrics, and that continuous metrics reveal smooth, predictable performance scaling.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Large language models display genuine emergent abilities that appear suddenly and unpredictably at larger scales.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A asserts that emergent abilities are true, unpredictable qualitative leaps happening at specific model scales. Paper B challenges this by demonstrating that these sharp transitions are artifacts of nonlinear or discontinuous evaluation metrics, and that continuous metrics reveal smooth, predictable performance scaling.\"\n}",
+  "usage": {
+    "promptTokenCount": 5235,
+    "candidatesTokenCount": 97,
+    "totalTokenCount": 5332,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5235
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 0.797
+}

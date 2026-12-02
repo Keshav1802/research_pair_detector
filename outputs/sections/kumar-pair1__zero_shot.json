@@ -1,0 +1,32 @@
+{
+  "pair_id": "kumar-pair1",
+  "strategy": "zero_shot",
+  "text_scope": "sections",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "timestamp_utc": "2026-12-02T18:48:13.390509+00:00",
+  "input_chars": {
+    "paper_a": 8878,
+    "paper_b": 8538
+  },
+  "prediction": {
+    "conflicting_claim": "Paper A claims that replacing the standard dot product with a multi-layer perceptron (MLP) learned similarity significantly improves collaborative filtering performance, whereas Paper B disputes this by showing that a properly tuned simple dot product substantially outperforms MLP-based learned similarities.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A introduces Neural Collaborative Filtering (NCF) and demonstrates that using a multi-layer perceptron to learn user-item interactions yields superior recommendation performance compared to traditional matrix factorization methods using inner products. In contrast, Paper B revisits the experimental setup of Paper A and finds that with proper hyperparameter tuning and baseline execution, the simple dot product (matrix factorization) actually outperforms or matches the MLP-based models. Paper B is thus unable to reproduce the claimed superiority of neural similarity learning over traditional matrix factorization.",
+    "is_valid_conflict_type": true
+  },
+  "raw_text": "{\n  \"conflicting_claim\": \"Paper A claims that replacing the standard dot product with a multi-layer perceptron (MLP) learned similarity significantly improves collaborative filtering performance, whereas Paper B disputes this by showing that a properly tuned simple dot product substantially outperforms MLP-based learned similarities.\",\n  \"conflict_type\": \"replication_failure\",\n  \"explanation\": \"Paper A introduces Neural Collaborative Filtering (NCF) and demonstrates that using a multi-layer perceptron to learn user-item interactions yields superior recommendation performance compared to traditional matrix factorization methods using inner products. In contrast, Paper B revisits the experimental setup of Paper A and finds that with proper hyperparameter tuning and baseline execution, the simple dot product (matrix factorization) actually outperforms or matches the MLP-based models. Paper B is thus unable to reproduce the claimed superiority of neural similarity learning over traditional matrix factorization.\"\n}",
+  "usage": {
+    "promptTokenCount": 4774,
+    "candidatesTokenCount": 182,
+    "totalTokenCount": 4956,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4774
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "latency_sec": 1.191
+}

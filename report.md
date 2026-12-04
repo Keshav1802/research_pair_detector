@@ -5,7 +5,7 @@
 
 ## 1. Selected Paper Pairs & Gold-Label Rationale
 
-Following the assignment guidance to look for replication studies and direct follow-up critiques in computer science, we selected three open-access arXiv paper pairs spanning distinct conflict categories:
+Following the assignment guidance to look for replication studies and direct follow-up critiques in computer science, I selected three open-access arXiv paper pairs spanning distinct conflict categories:
 
 | Pair ID | Paper A | Paper B | Gold Conflict Type | Why Meaningful |
 | --- | --- | --- | --- | --- |

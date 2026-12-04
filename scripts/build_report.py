@@ -159,7 +159,7 @@ def build_page_1() -> plt.Figure:
         ax,
         LEFT,
         y,
-        "Following the assignment guidance to inspect replication studies, benchmark re-evaluations, and direct follow-up critiques in computer science, we selected three open-access arXiv pairs covering three distinct conflict categories:",
+        "Following the assignment guidance to inspect replication studies, benchmark re-evaluations, and direct follow-up critiques in computer science, I selected three open-access arXiv pairs covering three distinct conflict categories:",
         wrap_chars=112,
         fontsize=8.0,
         line_step=0.014,
